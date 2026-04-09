@@ -7,36 +7,88 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <ImageView
-        android:id="@+id/imageView"
-        android:layout_width="307dp"
-        android:layout_height="518dp"
-        app:layout_constraintBottom_toTopOf="@+id/buttonVoltar"
-        app:layout_constraintEnd_toEndOf="parent"
+    <TextView
+        android:id="@+id/tvAltura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Altura:"
+        app:layout_constraintBottom_toTopOf="@+id/tvPeso"
+        app:layout_constraintEnd_toStartOf="@+id/Altura"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/happy" />
+        app:layout_constraintVertical_bias="0.521" />
 
-    <Button
-        android:id="@+id/buttonAvancar"
+    <TextView
+        android:id="@+id/tvPeso"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Avançar "
-        app:layout_constraintBottom_toBottomOf="@+id/buttonVoltar"
+        android:layout_marginBottom="80dp"
+        android:text="Peso:"
+        app:layout_constraintBottom_toTopOf="@+id/Calcular"
+        app:layout_constraintEnd_toStartOf="@+id/Peso"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/Altura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="96dp"
+        android:layout_marginEnd="40dp"
+        android:ems="10"
+        android:hint="1.60m"
+        android:inputType="number|numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/Peso"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
-        app:layout_constraintStart_toEndOf="@+id/buttonVoltar"
-        app:layout_constraintTop_toTopOf="@+id/buttonVoltar" />
+        app:layout_constraintStart_toEndOf="@+id/tvAltura"
+        app:layout_constraintTop_toTopOf="parent" />
 
-    <Button
-        android:id="@+id/buttonVoltar"
+    <EditText
+        android:id="@+id/Peso"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text=" Voltar "
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toStartOf="@+id/buttonAvancar"
+        android:layout_marginTop="72dp"
+        android:layout_marginEnd="36dp"
+        android:ems="10"
+        android:hint="50.7Kg"
+        android:inputType="number|numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/Calcular"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/tvPeso"
+        app:layout_constraintTop_toBottomOf="@+id/Altura" />
+
+    <Button
+        android:id="@+id/Calcular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:text="Calcular"
+        app:layout_constraintBottom_toTopOf="@+id/img"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/imageView" />
+        app:layout_constraintTop_toBottomOf="@+id/Peso" />
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="295dp"
+        android:layout_height="210dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Calcular"
+        app:srcCompat="@drawable/perfil" />
+
+    <TextView
+        android:id="@+id/tvIMC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
